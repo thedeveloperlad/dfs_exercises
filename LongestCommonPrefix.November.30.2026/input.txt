@@ -1,0 +1,11 @@
+3
+3
+flower flow flight
+3
+dog racecar car
+4
+string stringhouse strflex
+
+#1 2 fl
+#2 0 ""
+#3 6 string
