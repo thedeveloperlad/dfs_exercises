@@ -67,9 +67,17 @@ bool isSafe(int row, int col)
 
 void dfsLongestCommonPrefix(LongestCommonPrefix& state, int row)
 {
-	if (state.word[row])
+	if (row == state.word.length())
 	{
-
+		if (state.cnt > longestWordCounter)
+		{
+			longestWordCounter = state.cnt;
+		}
+		return;
+	} 
+	else if (state.word[row] == words[0].at(row))
+	{
+		// LongestCommonPrefix newState();
 	}
 }
 
@@ -99,6 +107,8 @@ int main()
 		// cout << words[0].at(1);
 		// cout << words[1].at(0);
 		// cout << words[2].at(3);
+
+		words[0].length();
 
 		// start DFS
 		for (int row=0; row < M; ++row)
